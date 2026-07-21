@@ -3,3 +3,5 @@ Current Features:
 - Addition
 - Subtraction
 - Multplication
+- Division
+
