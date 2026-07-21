@@ -4,4 +4,4 @@ Current Features:
 - Subtraction
 - Multplication
 - Division
-
+- Modulus
