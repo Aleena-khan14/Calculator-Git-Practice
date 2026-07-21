@@ -5,3 +5,4 @@ Current Features:
 - Multplication
 - Division
 - Modulus
+- Exponent
