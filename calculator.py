@@ -1,7 +1,7 @@
 from utils import add,subtract,multiply,divide,modulus,power
 
 print("Simple Calculator")
-print("1. Addition")AD
+print("1. Addition")
 print("2. Subtraction")
 print("3. Multiplication")
 print("4. Division")
@@ -10,9 +10,12 @@ print("6. EXponent")
 
 choice = input("Choose operation: ")
 
-num1 = int(input("Enter first number: "))
-num2 = int(input("Enter second number: "))
-
+try:
+    num1 = int(input("Enter first number: "))
+    num2 = int(input("Enter second number: "))
+except ValueError:
+     print("Invalid input! Please enter numeric values.")
+     exit()
 if choice == "1":
     print("Result:", add(num1, num2))
 elif choice == "2":
